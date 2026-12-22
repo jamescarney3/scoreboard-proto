@@ -1,0 +1,9 @@
+name: scoreboard_proto
+
+services:
+  client:
+    build: client
+    ports:
+      - '5173:5173'
+    volumes:
+      - ./client:/usr/src/scoreboard_proto_client

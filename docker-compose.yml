@@ -7,3 +7,12 @@ services:
       - '5173:5173'
     volumes:
       - ./client:/usr/src/scoreboard_proto_client
+
+  nhl_api_service:
+    build: ./nhl_api_service
+    ports:
+      - '5000:5000'
+    volumes:
+      - ./nhl_api_service:/app
+    working_dir: /app
+    command: flask --app app run --debug --host=0.0.0.0

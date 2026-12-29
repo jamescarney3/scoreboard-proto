@@ -1,3 +1,135 @@
+.play-by-play-view {
+  width: min(100% - 32px, 900px);
+  margin: 0 auto;
+  padding: 24px 0;
+  text-align: left;
+}
+
+.daily-games-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.daily-games-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.daily-games-nav a {
+  color: var(--text-h);
+}
+
+.daily-games-list li + li {
+  border-top: 1px solid var(--border);
+}
+
+.daily-games-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  color: var(--text-h);
+  text-decoration: none;
+}
+
+.daily-game-matchup {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.daily-game-teams,
+.daily-game-scores {
+  display: flex;
+  gap: 8px;
+}
+
+.daily-game-team {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.daily-game-scores {
+  display: grid;
+  grid-template-columns: 6ch 1ch 6ch;
+  column-gap: 8px;
+  align-items: center;
+}
+
+.daily-game-score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.daily-game-scores > :nth-child(2) {
+  text-align: center;
+}
+
+.daily-game-score:first-child {
+  justify-content: flex-end;
+}
+
+.daily-game-score:last-child {
+  justify-content: flex-start;
+}
+
+.daily-game-team img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.daily-game-status {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.daily-game-result {
+  display: flex;
+  align-items: center;
+}
+
+.daily-game-indicator {
+  border-radius: 4px;
+  padding: 3px 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.daily-game-indicator.live {
+  color: #fff;
+  background: #b42318;
+}
+
+.daily-game-indicator.pre {
+  color: var(--text-h);
+  border: 1px solid var(--border);
+}
+
+.daily-games-list a:hover {
+  color: var(--accent);
+}
+
+.play-by-play-json {
+  max-height: 70vh;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--code-bg);
+  color: var(--text-h);
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -42,8 +174,7 @@
     z-index: 1;
     top: 34px;
     height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg) scale(1.4);
   }
 
   .vite {
@@ -51,8 +182,7 @@
     top: 107px;
     height: 26px;
     width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg) scale(0.8);
   }
 }
 
